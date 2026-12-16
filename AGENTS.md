@@ -28,7 +28,7 @@ Never commit anything client-private: client names or contact details, emails, p
 GitHub rejects any single file over 100 MiB (104,857,600 bytes). Several full sims are already 96-102 MB. Check size before committing and re-encode if it is close.
 
 ## Compliance
-Every published piece keeps the responsible gambling line: 21+ only. Gambling problem? Call 1-800-GAMBLER. No guaranteed-win claims.
+Every published video and image keeps the responsible gambling line: 21+ only. Gambling problem? Call 1-800-GAMBLER. X post text is exempt from Dec 16 (Alok): the X bio carries it. No guaranteed-win claims.
 
 ## Approvals
 Posting, scheduling, or messaging the client needs Alok's go-ahead unless a task says otherwise.
