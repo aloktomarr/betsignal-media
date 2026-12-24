@@ -2,6 +2,13 @@
 
 Newest entry on top. Format: `## YYYY-MM-DD HH:MM IST · Claude|Codex · branch`
 
+## 2026-12-24 19:00 IST · Claude · main
+- Changed: added `videos/2026-12-24_hou-at-phi_sim_full.mp4` (5:25, 88 MB, replaced once at the same name) and `videos/2026-12-25_gb-at-chi_sim_full.mp4` (5:14, 86 MB). STATE.md refreshed.
+- Verified: both raw.githubusercontent.com URLs serve files of the right size.
+- NOT verified: nothing else changed here.
+- Next step: scheduled posts use these two URLs, so keep the file names until Dec 26.
+- Open questions: none new.
+
 ## 2026-12-24 13:37 IST · Claude · main
 - Changed: added `videos/2026-12-24_christmas-nba-prices_9x16.mp4` and the `_tiktok` cut (29.8 s, 18-19 MB each). STATE.md refreshed.
 - Verified: both raw.githubusercontent.com URLs return 200.
