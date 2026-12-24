@@ -2,6 +2,13 @@
 
 Newest entry on top. Format: `## YYYY-MM-DD HH:MM IST · Claude|Codex · branch`
 
+## 2026-12-24 13:37 IST · Claude · main
+- Changed: added `videos/2026-12-24_christmas-nba-prices_9x16.mp4` and the `_tiktok` cut (29.8 s, 18-19 MB each). STATE.md refreshed.
+- Verified: both raw.githubusercontent.com URLs return 200.
+- NOT verified: nothing else changed here.
+- Next step: add the next finished media; keep full sims under 100 MiB.
+- Open questions: none new.
+
 ## 2026-12-16 03:05 IST · Claude · main
 - Changed: added `videos/2026-12-15_sa-at-cle_nba-sim_full.mp4` (Dec 15 NBA simulated game, 5:09, 96 MB). STATE.md refreshed.
 - Verified: raw.githubusercontent.com URL for the video returns 200 with the full size.

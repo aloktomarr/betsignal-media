@@ -2,10 +2,10 @@
 
 Current state only. Replace stale lines; history goes in HANDOFF_LOG.md.
 
-_Last updated: 2026-12-16 03:05 IST (Claude)_
+_Last updated: 2026-12-24 13:37 IST (Claude)_
 
 ## Where things stand
-- `main` holds finished media through Dec 15 (latest: `videos/2026-12-15_sa-at-cle_nba-sim_full.mp4`, 96 MB).
+- `main` holds finished media through Dec 24 (latest: `videos/2026-12-24_christmas-nba-prices_9x16.mp4`, 18 MB).
 - Production notes, scripts and the content log live in the private working repo, not here. Read that repo's agent-context files for the daily routine.
 - Output so far: Oct 27 - Nov 30 explainer videos every 2-3 days; from Dec 7 daily explainers, NFL/NBA simulated-game videos, image cards and product demos.
 
